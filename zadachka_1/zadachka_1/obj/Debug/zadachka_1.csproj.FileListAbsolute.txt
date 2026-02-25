@@ -1,0 +1,10 @@
+D:\source\repose\zadachka_1\zadachka_1\bin\Debug\zadachka_1.exe.config
+D:\source\repose\zadachka_1\zadachka_1\bin\Debug\zadachka_1.exe
+D:\source\repose\zadachka_1\zadachka_1\bin\Debug\zadachka_1.pdb
+D:\source\repose\zadachka_1\zadachka_1\obj\Debug\zadachka_1.csproj.AssemblyReference.cache
+D:\source\repose\zadachka_1\zadachka_1\obj\Debug\zadachka_1.Properties.Resources.resources
+D:\source\repose\zadachka_1\zadachka_1\obj\Debug\zadachka_1.csproj.GenerateResource.cache
+D:\source\repose\zadachka_1\zadachka_1\obj\Debug\zadachka_1.csproj.CoreCompileInputs.cache
+D:\source\repose\zadachka_1\zadachka_1\obj\Debug\zadachka_1.exe
+D:\source\repose\zadachka_1\zadachka_1\obj\Debug\zadachka_1.pdb
+D:\source\repose\zadachka_1\zadachka_1\obj\Debug\zadachka_1.Form1.resources
